@@ -43,3 +43,4 @@ try {
 console.log('Sigo ejecutando el codigo de mi programa')
 
 console.log('**********************************************')
+console.log('**********************************************')
