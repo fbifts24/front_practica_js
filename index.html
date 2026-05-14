@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practica JS</title>
+</head>
+
+<body>
+    <h1>Que puedo hacer con JS</h1>
+
+    <h2>Eventos</h2>
+    <p id="demo">Este texto lo voy a cambiar con JS</p>
+
+    <button onclick="cambiarDemo()">Clickeame</button>
+    <br><br><br>
+
+
+
+    <p id="seleccionable"></p>
+    <button onclick="mostrar()">Clickeame</button>
+    <br><br><br>
+
+
+    <label for="escribime">Escribir algo</label>
+    <input type="text" id="escribime" onkeydown="cambiarEstilo()">
+    <br><br><br>
+
+    <label for="select" id="label">Cambio de color</label>
+    <select id="select" onchange="cambiarColor()">
+        <option value="rojo">Rojo</option>
+        <option value="verde">Verde</option>
+        <option value="azul">Azul</option>
+    </select>
+
+    <!--     <button id="btn-select" onclick="cambiarColorOriginal()">Color original</button> -->
+
+    <button id="btn-select">Color original</button>
+    <br><br><br>
+
+
+
+    <p>Lista para el asasdo</p>
+    <button id="btn-lista" onclick="mostrarLista()">Mostrar lista</button>
+    <ul id="lista">
+    </ul>
+
+    <h2>Creamos lista dinámica</h2>
+
+    
+    <input type="text" id="itemInput">
+    <button onclick="agregarItem()">Agregar item</button>
+    
+    <div id="contenedorLista"></div>
+
+    <br><br><br>
+
+    <script src="./scripts/script.js"></script>
+</body>
+
+</html>
